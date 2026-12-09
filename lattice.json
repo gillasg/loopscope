@@ -1,0 +1,12 @@
+{
+  "id": "loopscope",
+  "name": "LoopScope",
+  "url": null,
+  "web_port": null,
+  "systemd_units": [],
+  "process_patterns": ["loopscope"],
+  "colab_session_prefixes": ["loopscope"],
+  "metrics_endpoint": null,
+  "status_file": null,
+  "safe_actions": ["start", "restart", "stop"]
+}
