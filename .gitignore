@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+*.safetensors
+*.bin
+*.gguf
+*.npz
+*.pt
+*.pth
+model_cache/
+hf_cache/
+loopscope_out/
+reports/_raw/
+.env

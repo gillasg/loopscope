@@ -1,0 +1,807 @@
+{
+ "model": "Nanbeige/Nanbeige4.3-3B",
+ "seed": 20261210,
+ "fewshot": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\n",
+ "prompts": [
+  {
+   "id": "ari-000",
+   "index": 0,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 82 + 49?\nA:",
+   "expected": "131",
+   "expected_normalized": "131"
+  },
+  {
+   "id": "ari-001",
+   "index": 1,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 73 + 71?\nA:",
+   "expected": "144",
+   "expected_normalized": "144"
+  },
+  {
+   "id": "ari-002",
+   "index": 2,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 43 + 29?\nA:",
+   "expected": "72",
+   "expected_normalized": "72"
+  },
+  {
+   "id": "ari-003",
+   "index": 3,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 65 + 50?\nA:",
+   "expected": "115",
+   "expected_normalized": "115"
+  },
+  {
+   "id": "ari-004",
+   "index": 4,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 48 + 24?\nA:",
+   "expected": "72",
+   "expected_normalized": "72"
+  },
+  {
+   "id": "ari-005",
+   "index": 5,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 58 + 80?\nA:",
+   "expected": "138",
+   "expected_normalized": "138"
+  },
+  {
+   "id": "ari-006",
+   "index": 6,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 28 + 32?\nA:",
+   "expected": "60",
+   "expected_normalized": "60"
+  },
+  {
+   "id": "ari-007",
+   "index": 7,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 69 + 80?\nA:",
+   "expected": "149",
+   "expected_normalized": "149"
+  },
+  {
+   "id": "ari-008",
+   "index": 8,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 37 - 27?\nA:",
+   "expected": "10",
+   "expected_normalized": "10"
+  },
+  {
+   "id": "ari-009",
+   "index": 9,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 38 - 18?\nA:",
+   "expected": "20",
+   "expected_normalized": "20"
+  },
+  {
+   "id": "ari-010",
+   "index": 10,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 89 - 14?\nA:",
+   "expected": "75",
+   "expected_normalized": "75"
+  },
+  {
+   "id": "ari-011",
+   "index": 11,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 73 - 23?\nA:",
+   "expected": "50",
+   "expected_normalized": "50"
+  },
+  {
+   "id": "ari-012",
+   "index": 12,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 90 - 11?\nA:",
+   "expected": "79",
+   "expected_normalized": "79"
+  },
+  {
+   "id": "ari-013",
+   "index": 13,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 79 - 29?\nA:",
+   "expected": "50",
+   "expected_normalized": "50"
+  },
+  {
+   "id": "ari-014",
+   "index": 14,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 12 * 8?\nA:",
+   "expected": "96",
+   "expected_normalized": "96"
+  },
+  {
+   "id": "ari-015",
+   "index": 15,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 12 * 7?\nA:",
+   "expected": "84",
+   "expected_normalized": "84"
+  },
+  {
+   "id": "ari-016",
+   "index": 16,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 12 * 8?\nA:",
+   "expected": "96",
+   "expected_normalized": "96"
+  },
+  {
+   "id": "ari-017",
+   "index": 17,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 15 * 9?\nA:",
+   "expected": "135",
+   "expected_normalized": "135"
+  },
+  {
+   "id": "ari-018",
+   "index": 18,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 6 * 8?\nA:",
+   "expected": "48",
+   "expected_normalized": "48"
+  },
+  {
+   "id": "ari-019",
+   "index": 19,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 18 * 9?\nA:",
+   "expected": "162",
+   "expected_normalized": "162"
+  },
+  {
+   "id": "ari-020",
+   "index": 20,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 15 * 6?\nA:",
+   "expected": "90",
+   "expected_normalized": "90"
+  },
+  {
+   "id": "ari-021",
+   "index": 21,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 18 * 6?\nA:",
+   "expected": "108",
+   "expected_normalized": "108"
+  },
+  {
+   "id": "ari-022",
+   "index": 22,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is (7 * 10) - 25?\nA:",
+   "expected": "45",
+   "expected_normalized": "45"
+  },
+  {
+   "id": "ari-023",
+   "index": 23,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is (7 * 7) - 17?\nA:",
+   "expected": "32",
+   "expected_normalized": "32"
+  },
+  {
+   "id": "ari-024",
+   "index": 24,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is (6 * 9) + 37?\nA:",
+   "expected": "91",
+   "expected_normalized": "91"
+  },
+  {
+   "id": "ari-025",
+   "index": 25,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is (13 * 6) + 18?\nA:",
+   "expected": "96",
+   "expected_normalized": "96"
+  },
+  {
+   "id": "ari-026",
+   "index": 26,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is (8 * 10) + 24?\nA:",
+   "expected": "104",
+   "expected_normalized": "104"
+  },
+  {
+   "id": "ari-027",
+   "index": 27,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is (7 * 8) - 11?\nA:",
+   "expected": "45",
+   "expected_normalized": "45"
+  },
+  {
+   "id": "ari-028",
+   "index": 28,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 42 / 3?\nA:",
+   "expected": "14",
+   "expected_normalized": "14"
+  },
+  {
+   "id": "ari-029",
+   "index": 29,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 64 / 4?\nA:",
+   "expected": "16",
+   "expected_normalized": "16"
+  },
+  {
+   "id": "ari-030",
+   "index": 30,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 66 / 6?\nA:",
+   "expected": "11",
+   "expected_normalized": "11"
+  },
+  {
+   "id": "ari-031",
+   "index": 31,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 12 squared?\nA:",
+   "expected": "144",
+   "expected_normalized": "144"
+  },
+  {
+   "id": "ari-032",
+   "index": 32,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 6 squared?\nA:",
+   "expected": "36",
+   "expected_normalized": "36"
+  },
+  {
+   "id": "ari-033",
+   "index": 33,
+   "category": "arithmetic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is 15 squared?\nA:",
+   "expected": "225",
+   "expected_normalized": "225"
+  },
+  {
+   "id": "log-034",
+   "index": 34,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 40 an even number? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-035",
+   "index": 35,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 69 an even number? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-036",
+   "index": 36,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 68 an even number? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-037",
+   "index": 37,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 59 an even number? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-038",
+   "index": 38,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 84 an even number? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-039",
+   "index": 39,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 45 an even number? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-040",
+   "index": 40,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 54 an even number? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-041",
+   "index": 41,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 79 an even number? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-042",
+   "index": 42,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 16 an even number? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-043",
+   "index": 43,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 69 an even number? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-044",
+   "index": 44,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All mammals feed their young with milk. A dolphin is a mammal. Does a dolphin feed its young with milk? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-045",
+   "index": 45,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All birds have feathers. A penguin is a bird. Does a penguin have feathers? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-046",
+   "index": 46,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All metals conduct electricity. Copper is a metal. Does copper conduct electricity? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-047",
+   "index": 47,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All rectangles have four sides. A square is a rectangle. Does a square have four sides? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-048",
+   "index": 48,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All fish live in water. A shark is a fish. Does a shark live on land? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-049",
+   "index": 49,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All spiders have eight legs. An insect with six legs is shown. Does a six-legged insect have eight legs like a spider? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-050",
+   "index": 50,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All trees have leaves. A rock is not a tree. Does a rock grow leaves like a tree? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-051",
+   "index": 51,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All prime numbers greater than 2 are odd. 9 is greater than 2 but is not prime. Is 9 prime? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-052",
+   "index": 52,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 47 greater than 39? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-053",
+   "index": 53,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 25 greater than 61? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-054",
+   "index": 54,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 88 greater than 88? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-055",
+   "index": 55,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 13 greater than 29? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-056",
+   "index": 56,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 72 greater than 70? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-057",
+   "index": 57,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 9 greater than 15? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-058",
+   "index": 58,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Is 100 greater than 99? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-059",
+   "index": 59,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the next number in the sequence 3, 5, 7, 9, ...?\nA:",
+   "expected": "11",
+   "expected_normalized": "11"
+  },
+  {
+   "id": "log-060",
+   "index": 60,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the next number in the sequence 10, 20, 30, 40, ...?\nA:",
+   "expected": "50",
+   "expected_normalized": "50"
+  },
+  {
+   "id": "log-061",
+   "index": 61,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the next number in the sequence 2, 4, 8, 16, ...?\nA:",
+   "expected": "32",
+   "expected_normalized": "32"
+  },
+  {
+   "id": "log-062",
+   "index": 62,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the next number in the sequence 20, 17, 14, 11, ...?\nA:",
+   "expected": "8",
+   "expected_normalized": "8"
+  },
+  {
+   "id": "log-063",
+   "index": 63,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: A triangle has three sides. A circle is shown. Does a circle have three sides? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-064",
+   "index": 64,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Water is a liquid at room temperature. Ice is frozen water. Is ice a liquid at room temperature? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "log-065",
+   "index": 65,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: All vowels are letters. E is a vowel. Is E a letter? Answer yes or no.\nA:",
+   "expected": "yes",
+   "expected_normalized": "yes"
+  },
+  {
+   "id": "log-066",
+   "index": 66,
+   "category": "logic",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: No reptiles can fly unaided. A snake is a reptile. Can a snake fly unaided? Answer yes or no.\nA:",
+   "expected": "no",
+   "expected_normalized": "no"
+  },
+  {
+   "id": "fac-067",
+   "index": 67,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of Japan?\nA:",
+   "expected": "Tokyo",
+   "expected_normalized": "tokyo"
+  },
+  {
+   "id": "fac-068",
+   "index": 68,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of Australia?\nA:",
+   "expected": "Canberra",
+   "expected_normalized": "canberra"
+  },
+  {
+   "id": "fac-069",
+   "index": 69,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of Canada?\nA:",
+   "expected": "Ottawa",
+   "expected_normalized": "ottawa"
+  },
+  {
+   "id": "fac-070",
+   "index": 70,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of Brazil?\nA:",
+   "expected": "Brasilia",
+   "expected_normalized": "brasilia"
+  },
+  {
+   "id": "fac-071",
+   "index": 71,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of Egypt?\nA:",
+   "expected": "Cairo",
+   "expected_normalized": "cairo"
+  },
+  {
+   "id": "fac-072",
+   "index": 72,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of India?\nA:",
+   "expected": "New Delhi",
+   "expected_normalized": "new delhi"
+  },
+  {
+   "id": "fac-073",
+   "index": 73,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the capital of Germany?\nA:",
+   "expected": "Berlin",
+   "expected_normalized": "berlin"
+  },
+  {
+   "id": "fac-074",
+   "index": 74,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the chemical symbol for gold?\nA:",
+   "expected": "Au",
+   "expected_normalized": "au"
+  },
+  {
+   "id": "fac-075",
+   "index": 75,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the chemical symbol for iron?\nA:",
+   "expected": "Fe",
+   "expected_normalized": "fe"
+  },
+  {
+   "id": "fac-076",
+   "index": 76,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the chemical symbol for oxygen?\nA:",
+   "expected": "O",
+   "expected_normalized": "o"
+  },
+  {
+   "id": "fac-077",
+   "index": 77,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the chemical symbol for silver?\nA:",
+   "expected": "Ag",
+   "expected_normalized": "ag"
+  },
+  {
+   "id": "fac-078",
+   "index": 78,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Which planet is known as the Red Planet?\nA:",
+   "expected": "Mars",
+   "expected_normalized": "mars"
+  },
+  {
+   "id": "fac-079",
+   "index": 79,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Which planet is closest to the Sun?\nA:",
+   "expected": "Mercury",
+   "expected_normalized": "mercury"
+  },
+  {
+   "id": "fac-080",
+   "index": 80,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Which planet is the largest in the Solar System?\nA:",
+   "expected": "Jupiter",
+   "expected_normalized": "jupiter"
+  },
+  {
+   "id": "fac-081",
+   "index": 81,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: How many continents are there on Earth?\nA:",
+   "expected": "7",
+   "expected_normalized": "7"
+  },
+  {
+   "id": "fac-082",
+   "index": 82,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the largest ocean on Earth?\nA:",
+   "expected": "Pacific",
+   "expected_normalized": "pacific"
+  },
+  {
+   "id": "fac-083",
+   "index": 83,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the longest river in the world?\nA:",
+   "expected": "Nile",
+   "expected_normalized": "nile"
+  },
+  {
+   "id": "fac-084",
+   "index": 84,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: On which continent is the Sahara Desert?\nA:",
+   "expected": "Africa",
+   "expected_normalized": "africa"
+  },
+  {
+   "id": "fac-085",
+   "index": 85,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What gas do plants absorb from the air for photosynthesis?\nA:",
+   "expected": "Carbon dioxide",
+   "expected_normalized": "carbon dioxide"
+  },
+  {
+   "id": "fac-086",
+   "index": 86,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: How many sides does a hexagon have?\nA:",
+   "expected": "6",
+   "expected_normalized": "6"
+  },
+  {
+   "id": "fac-087",
+   "index": 87,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: How many minutes are in one hour?\nA:",
+   "expected": "60",
+   "expected_normalized": "60"
+  },
+  {
+   "id": "fac-088",
+   "index": 88,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: How many days are in a leap year?\nA:",
+   "expected": "366",
+   "expected_normalized": "366"
+  },
+  {
+   "id": "fac-089",
+   "index": 89,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the freezing point of water in degrees Celsius?\nA:",
+   "expected": "0",
+   "expected_normalized": "0"
+  },
+  {
+   "id": "fac-090",
+   "index": 90,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Who wrote the play Romeo and Juliet?\nA:",
+   "expected": "Shakespeare",
+   "expected_normalized": "shakespeare"
+  },
+  {
+   "id": "fac-091",
+   "index": 91,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the currency of Japan?\nA:",
+   "expected": "Yen",
+   "expected_normalized": "yen"
+  },
+  {
+   "id": "fac-092",
+   "index": 92,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the currency of the United Kingdom?\nA:",
+   "expected": "Pound",
+   "expected_normalized": "pound"
+  },
+  {
+   "id": "fac-093",
+   "index": 93,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Which animal is known as the king of the jungle?\nA:",
+   "expected": "Lion",
+   "expected_normalized": "lion"
+  },
+  {
+   "id": "fac-094",
+   "index": 94,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: How many legs does a spider have?\nA:",
+   "expected": "8",
+   "expected_normalized": "8"
+  },
+  {
+   "id": "fac-095",
+   "index": 95,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the main language spoken in Brazil?\nA:",
+   "expected": "Portuguese",
+   "expected_normalized": "portuguese"
+  },
+  {
+   "id": "fac-096",
+   "index": 96,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: Which instrument measures temperature?\nA:",
+   "expected": "Thermometer",
+   "expected_normalized": "thermometer"
+  },
+  {
+   "id": "fac-097",
+   "index": 97,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What color do you get by mixing blue and yellow paint?\nA:",
+   "expected": "Green",
+   "expected_normalized": "green"
+  },
+  {
+   "id": "fac-098",
+   "index": 98,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: What is the largest mammal in the world?\nA:",
+   "expected": "Blue whale",
+   "expected_normalized": "blue whale"
+  },
+  {
+   "id": "fac-099",
+   "index": 99,
+   "category": "factual",
+   "prompt": "Q: What is 2 + 2?\nA: 4\nQ: What is the capital of France?\nA: Paris\nQ: Is 7 an odd number? Answer yes or no.\nA: yes\nQ: How many hours are in two days?\nA:",
+   "expected": "48",
+   "expected_normalized": "48"
+  }
+ ]
+}

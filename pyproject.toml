@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loopscope"
+version = "0.1.0"
+description = "LoopScope Phase 1: loop instrumentation for Nanbeige4.3-3B"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+colab = ["torch", "transformers>=4.51.1", "numpy", "huggingface_hub"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
