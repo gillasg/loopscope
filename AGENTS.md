@@ -18,10 +18,16 @@ Research brief: `/home/dev/code/docs/loopscope-research.md` (read it first).
 - `scripts/run_phase1_colab.py` — staged Colab L4 runner (capture lens
   atlas, generations, interventions, tuned lens). Weights live only in
   the Colab VM; never commit weights or captured hidden-state tensors.
+- `scripts/run_phase23_colab.py` — Phases 2–3 runner (MLP neuron
+  capture/differential stats, neuron + residual steering, self-healing,
+  halting/timing, Loop-3 diagnosis/cures incl. DiscoLoop, follow-ups);
+  `scripts/assemble_phase23.py` aggregates its raw JSONs.
 - `tests/` — synthetic unit tests (fake modules / tiny vectors, no weights).
 - `reports/` — `phase1-nanbeige.md` (paper-grade report),
   `metrics.json` (full numbers), `loopscope-frames.json` (compact
-  viewer-ready subsample: 24 prompts x 44 visits x top-5).
+  viewer-ready subsample: 24 prompts x 44 visits x top-5);
+  `phase2-3-ambitious.md` + `phase23-metrics.json` +
+  `loopscope-frames-p23.json` (24 x 44 top-5 + top-12 neuron acts).
 
 ## Rules
 

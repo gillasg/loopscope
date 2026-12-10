@@ -11,4 +11,5 @@ model_cache/
 hf_cache/
 loopscope_out/
 reports/_raw/
+reports/_raw_p23/
 .env
