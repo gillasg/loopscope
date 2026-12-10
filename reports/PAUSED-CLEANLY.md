@@ -1,5 +1,9 @@
 # LoopScope Phase 1 — PAUSED-CLEANLY (overnight, 2026-12-10)
 
+> **Superseded 2026-12-10:** Phase 1 resumed and completed on `mac_pro`
+> (`loopscope-p1r`, Δ1.87 CU, teardown verified 0×2). See
+> `reports/phase1-nanbeige.md` + `reports/metrics.json`.
+
 Status: **paused cleanly — no Colab attempts tonight after this stub.**
 Orchestrator instruction: MacBook shut down overnight; do not retry the
 MacBook. `mac_pro` credentials are **not present on the Oracle host**

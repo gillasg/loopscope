@@ -64,13 +64,15 @@ def main():
                 "visit": v + 1, "layer": v % 22, "loop": v // 22 + 1,
                 "mean_correct_prob": mean([c["correct_prob"] for c in cell]),
                 "frac_top1": mean([1.0 if c["correct_in_top1"] else 0.0 for c in cell]),
-                "frac_in_top5": mean([1.0 if c["correct_in_top5"] else 0.0 for c in cell]),
+                "frac_in_top5": mean([1.0 if c.get(
+                    "correct_in_top5", c["correct_rank"] < 5) else 0.0 for c in cell]),
                 "mean_entropy": mean([c["entropy"] for c in cell]),
             })
         first_top1, first_top5 = [], []
         for r in records:
             f1 = next((i + 1 for i, c in enumerate(r["visits"]) if c["correct_in_top1"]), None)
-            f5 = next((i + 1 for i, c in enumerate(r["visits"]) if c["correct_in_top5"]), None)
+            f5 = next((i + 1 for i, c in enumerate(r["visits"])
+                       if c.get("correct_in_top5", c["correct_rank"] < 5)), None)
             first_top1.append(f1)
             first_top5.append(f5)
         def summ(vals):

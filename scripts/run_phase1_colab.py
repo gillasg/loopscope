@@ -120,7 +120,9 @@ def stage_capture(prompts, tok, model, limit=None):
             ins = torch.stack([v[0] for v in collector.inputs]).float()
             hidden_out[idx] = outs.cpu().numpy().astype(np.float16)
             hidden_in[idx] = ins.cpu().numpy().astype(np.float16)
-            fh = out.last_hidden_state[0, -1].float()
+            fh = (out.last_hidden_state[0, -1].float()
+                  if hasattr(out, "last_hidden_state")
+                  else norm_outputs[-1][0, -1].float())  # transformers v5
             final_hidden[idx] = fh.cpu().numpy()
             bnd = norm_outputs[0][0, -1].float()
             boundary_hidden[idx] = bnd.cpu().numpy()
@@ -143,6 +145,7 @@ def stage_capture(prompts, tok, model, limit=None):
                     "correct_prob": float(cp[v].item()),
                     "correct_rank": rank,
                     "correct_in_top1": bool(int(top_ids[v][0]) == cid),
+                    "correct_in_top5": bool(rank < 5),
                     "entropy": float(ent[v].item()),
                 })
             b_rank = int((b_probs > b_probs[cid]).sum().item())
@@ -152,6 +155,7 @@ def stage_capture(prompts, tok, model, limit=None):
                 "correct_prob": float(b_probs[cid].item()),
                 "correct_rank": b_rank,
                 "correct_in_top1": bool(int(b_top.indices[0]) == cid),
+                "correct_in_top5": bool(b_rank < 5),
             }
             records.append({
                 "index": idx, "id": p["id"], "category": p["category"],
@@ -357,7 +361,7 @@ def main():
     ap.add_argument("--stage", default=os.environ.get("LOOPSCOPE_STAGE"),
                     choices=["capture", "gen_full", "gen_loop1", "gen_loop3",
                              "donor", "zero", "tuned", "smoke"])
-    args = ap.parse_args()
+    args, _unknown = ap.parse_known_args()  # colab kernel passes its own argv
     if not args.stage:
         raise SystemExit("set --stage or LOOPSCOPE_STAGE env")
     prompts = load_prompts(PROMPTS_PATH)
