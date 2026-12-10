@@ -50,9 +50,14 @@ def load_model():
         "cuda", torch.cuda.is_available(),
         torch.cuda.get_device_name(0) if torch.cuda.is_available() else "-")
     tok = AutoTokenizer.from_pretrained(MODEL_ID, trust_remote_code=True)
-    model = AutoModelForCausalLM.from_pretrained(
-        MODEL_ID, trust_remote_code=True, torch_dtype=torch.bfloat16,
-        attn_implementation="sdpa")
+    try:
+        model = AutoModelForCausalLM.from_pretrained(
+            MODEL_ID, trust_remote_code=True, torch_dtype=torch.bfloat16,
+            attn_implementation="sdpa")
+    except TypeError:
+        model = AutoModelForCausalLM.from_pretrained(
+            MODEL_ID, trust_remote_code=True, dtype=torch.bfloat16,
+            attn_implementation="sdpa")
     model = model.cuda().eval()
     log("params(alloc GB)", round(torch.cuda.memory_allocated() / 1e9, 2))
     return tok, model
@@ -88,6 +93,7 @@ def stage_capture(prompts, tok, model, limit=None):
     h_norm = norm.register_forward_hook(
         lambda m, i, o: norm_outputs.append(o.detach()))
     records = []
+    W32 = lm_head.weight.detach().float()  # reused for every lens matmul
     hidden_out = np.zeros((len(prompts), NUM_VISITS, 3072), dtype=np.float16)
     hidden_in = np.zeros((len(prompts), NUM_VISITS, 3072), dtype=np.float16)
     final_hidden = np.zeros((len(prompts), 3072), dtype=np.float32)
@@ -121,9 +127,9 @@ def stage_capture(prompts, tok, model, limit=None):
             # logit lens: final norm (shared) + lm_head on every visit output
             with torch.no_grad():
                 normed = norm(outs.to("cuda")).float()
-                logits = normed @ lm_head.weight.float().T  # 44 x vocab
+                logits = normed @ W32.T  # 44 x vocab
                 probs, top_ids, top_p, cp, ent = lens_block(logits, cid, tok)
-                b_logits = (bnd.cuda() @ lm_head.weight.float().T)
+                b_logits = (bnd.cuda() @ W32.T)
                 b_probs = torch.softmax(b_logits.float(), dim=-1)
                 b_top = b_probs.topk(5)
             visits = []
@@ -348,10 +354,12 @@ def stage_tuned(prompts):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True,
+    ap.add_argument("--stage", default=os.environ.get("LOOPSCOPE_STAGE"),
                     choices=["capture", "gen_full", "gen_loop1", "gen_loop3",
                              "donor", "zero", "tuned", "smoke"])
     args = ap.parse_args()
+    if not args.stage:
+        raise SystemExit("set --stage or LOOPSCOPE_STAGE env")
     prompts = load_prompts(PROMPTS_PATH)
     os.makedirs(OUT, exist_ok=True)
     if args.stage == "tuned":
