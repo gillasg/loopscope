@@ -22,12 +22,18 @@ Research brief: `/home/dev/code/docs/loopscope-research.md` (read it first).
   capture/differential stats, neuron + residual steering, self-healing,
   halting/timing, Loop-3 diagnosis/cures incl. DiscoLoop, follow-ups);
   `scripts/assemble_phase23.py` aggregates its raw JSONs.
+- `scripts/run_phase4_colab.py` — Phase-4 runner (Patchscope/LatentLens
+  decode, n=100 held-out validation of layer-19 steering and the DiscoLoop
+  cure, LoopMax speculation check); `scripts/assemble_phase4.py` computes
+  bootstrap CIs and writes the figures; `scripts/gen_prompts_heldout.py`
+  builds the hash-disjoint 100-prompt held-out set.
 - `tests/` — synthetic unit tests (fake modules / tiny vectors, no weights).
 - `reports/` — `phase1-nanbeige.md` (paper-grade report),
   `metrics.json` (full numbers), `loopscope-frames.json` (compact
   viewer-ready subsample: 24 prompts x 44 visits x top-5);
   `phase2-3-ambitious.md` + `phase23-metrics.json` +
-  `loopscope-frames-p23.json` (24 x 44 top-5 + top-12 neuron acts).
+  `loopscope-frames-p23.json` (24 x 44 top-5 + top-12 neuron acts);
+  `phase4-closure.md` + `phase4-metrics.json` + `figures/`.
 
 ## Rules
 

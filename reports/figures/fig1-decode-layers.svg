@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="560" viewBox="0 0 1180 560" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="1180" height="560" fill="#0B1220"/>
+<text x="48" y="52" fill="#E8EDF6" font-size="22" font-weight="600">Patchscope, LatentLens and tuned-lens readout per layer visit</text>
+<text x="48" y="78" fill="#8A94A6" font-size="13">Nanbeige4.3-3B · 22 physical layers × 2 loops · token-answer recovery at each of the 44 visits</text>
+<rect x="96" y="110" width="1010" height="350" fill="none" stroke="#1E2A3E" stroke-width="1"/>
+<line x1="96" y1="460.0" x2="1106" y2="460.0" stroke="#1E2A3E" stroke-width="1" opacity="0.6"/>
+<text x="88" y="464.0" fill="#8A94A6" font-size="10" text-anchor="end">0</text>
+<line x1="96" y1="343.3" x2="1106" y2="343.3" stroke="#1E2A3E" stroke-width="1" opacity="0.6"/>
+<text x="88" y="347.3" fill="#8A94A6" font-size="10" text-anchor="end">0.2</text>
+<line x1="96" y1="226.7" x2="1106" y2="226.7" stroke="#1E2A3E" stroke-width="1" opacity="0.6"/>
+<text x="88" y="230.7" fill="#8A94A6" font-size="10" text-anchor="end">0.4</text>
+<line x1="96" y1="110.0" x2="1106" y2="110.0" stroke="#1E2A3E" stroke-width="1" opacity="0.6"/>
+<text x="88" y="114.0" fill="#8A94A6" font-size="10" text-anchor="end">0.6</text>
+<line x1="96.0" y1="110" x2="96.0" y2="460" stroke="#1E2A3E" stroke-width="1" opacity="0.4"/>
+<text x="96.0" y="476" fill="#8A94A6" font-size="10" text-anchor="middle">1</text>
+<line x1="330.9" y1="110" x2="330.9" y2="460" stroke="#1E2A3E" stroke-width="1" opacity="0.4"/>
+<text x="330.9" y="476" fill="#8A94A6" font-size="10" text-anchor="middle">11</text>
+<line x1="589.3" y1="110" x2="589.3" y2="460" stroke="#1E2A3E" stroke-width="1" opacity="0.4"/>
+<text x="589.3" y="476" fill="#8A94A6" font-size="10" text-anchor="middle">22</text>
+<line x1="612.7" y1="110" x2="612.7" y2="460" stroke="#1E2A3E" stroke-width="1" opacity="0.4"/>
+<text x="612.7" y="476" fill="#8A94A6" font-size="10" text-anchor="middle">23</text>
+<line x1="847.6" y1="110" x2="847.6" y2="460" stroke="#1E2A3E" stroke-width="1" opacity="0.4"/>
+<text x="847.6" y="476" fill="#8A94A6" font-size="10" text-anchor="middle">33</text>
+<line x1="1106.0" y1="110" x2="1106.0" y2="460" stroke="#1E2A3E" stroke-width="1" opacity="0.4"/>
+<text x="1106.0" y="476" fill="#8A94A6" font-size="10" text-anchor="middle">44</text>
+<text x="601.0" y="494" fill="#8A94A6" font-size="11" text-anchor="middle">visit (1–22 = Loop 1, 23–44 = Loop 2)</text>
+<text x="52" y="285.0" fill="#8A94A6" font-size="11" text-anchor="middle" transform="rotate(-90 52 285.0)">top-1 answer recovery</text>
+<rect x="601.0" y="110" width="505.0" height="350" fill="#E9A13B" opacity="0.05"/>
+<path d="M96.0,460.0 L L119.5,460.0 M143.0,460.0 L L166.5,460.0 M190.0,460.0 L L213.4,460.0 M236.9,460.0 L L260.4,460.0 M283.9,460.0 L L307.4,454.2 M330.9,436.7 L L354.4,454.2 M377.9,401.7 L L401.3,390.0 M424.8,454.2 L L448.3,436.7 M471.8,430.8 L L495.3,436.7 M518.8,285.0 L L542.3,226.7 M565.8,174.2 L L589.3,180.0 M612.7,203.3 L L636.2,244.2 M659.7,215.0 L L683.2,215.0 M706.7,285.0 L L730.2,442.5 M753.7,442.5 L L777.2,460.0 M800.7,395.8 L L824.1,454.2 M847.6,460.0 L L871.1,460.0 M894.6,442.5 L L918.1,442.5 M941.6,448.3 L L965.1,454.2 M988.6,425.0 L L1012.0,302.5 M1035.5,220.8 L L1059.0,127.5 M1082.5,40.0 L L1106.0,10.8" fill="none" stroke="#5B8DEF" stroke-width="2.2"/>
+<line x1="760" y1="122" x2="778" y2="122" stroke="#5B8DEF" stroke-width="2.6"/>
+<text x="786" y="126" fill="#E8EDF6" font-size="11">logit lens</text>
+<path d="M96.0,80.8 L L119.5,80.8 M143.0,66.2 L L166.5,51.7 M190.0,51.7 L L213.4,66.2 M236.9,51.7 L L260.4,66.2 M283.9,51.7 L L307.4,66.2 M330.9,66.2 L L354.4,66.2 M377.9,51.7 L L401.3,51.7 M424.8,37.1 L L448.3,37.1 M471.8,22.5 L L495.3,37.1 M518.8,22.5 L L542.3,22.5 M565.8,22.5 L L589.3,37.1 M612.7,22.5 L L636.2,22.5 M659.7,7.9 L L683.2,7.9 M706.7,7.9 L L730.2,7.9 M753.7,7.9 L L777.2,7.9 M800.7,7.9 L L824.1,22.5 M847.6,22.5 L L871.1,7.9 M894.6,22.5 L L918.1,22.5 M941.6,22.5 L L965.1,22.5 M988.6,22.5 L L1012.0,37.1 M1035.5,37.1 L L1059.0,22.5 M1082.5,37.1 L L1106.0,22.5" fill="none" stroke="#3FB6A8" stroke-width="2.2"/>
+<line x1="760" y1="144" x2="778" y2="144" stroke="#3FB6A8" stroke-width="2.6"/>
+<text x="786" y="148" fill="#E8EDF6" font-size="11">tuned lens (test-40)</text>
+<path d="M96.0,460.0 L L119.5,460.0 M143.0,460.0 L L166.5,460.0 M190.0,460.0 L L213.4,460.0 M236.9,460.0 L L260.4,460.0 M283.9,460.0 L L307.4,460.0 M330.9,460.0 L L354.4,411.4 M377.9,423.5 L L401.3,362.8 M424.8,253.4 L L448.3,253.4 M471.8,253.4 L L495.3,253.4 M518.8,241.2 L L542.3,241.2 M565.8,216.9 L L589.3,216.9 M612.7,460.0 L L636.2,460.0 M659.7,460.0 L L683.2,460.0 M706.7,460.0 L L730.2,460.0 M753.7,460.0 L L777.2,460.0 M800.7,460.0 L L824.1,460.0 M847.6,460.0 L L871.1,423.5 M894.6,411.4 L L918.1,289.9 M941.6,253.4 L L965.1,253.4 M988.6,241.2 L L1012.0,241.2 M1035.5,253.4 L L1059.0,46.8 M1082.5,22.5 L L1106.0,435.7" fill="none" stroke="#E9A13B" stroke-width="2.2"/>
+<line x1="760" y1="166" x2="778" y2="166" stroke="#E9A13B" stroke-width="2.6"/>
+<text x="786" y="170" fill="#E8EDF6" font-size="11">Patchscope</text>
+<path d="M96.0,460.0 L L119.5,460.0 M143.0,460.0 L L166.5,460.0 M190.0,460.0 L L213.4,460.0 M236.9,460.0 L L260.4,460.0 M283.9,460.0 L L307.4,460.0 M330.9,460.0 L L354.4,460.0 M377.9,460.0 L L401.3,460.0 M424.8,460.0 L L448.3,460.0 M471.8,460.0 L L495.3,460.0 M518.8,460.0 L L542.3,460.0 M565.8,460.0 L L589.3,460.0 M612.7,460.0 L L636.2,460.0 M659.7,460.0 L L683.2,460.0 M706.7,460.0 L L730.2,460.0 M753.7,460.0 L L777.2,460.0 M800.7,460.0 L L824.1,460.0 M847.6,460.0 L L871.1,460.0 M894.6,460.0 L L918.1,460.0 M941.6,460.0 L L965.1,460.0 M988.6,460.0 L L1012.0,460.0 M1035.5,460.0 L L1059.0,460.0 M1082.5,460.0 L L1106.0,460.0" fill="none" stroke="#A78BFA" stroke-width="2.2"/>
+<line x1="760" y1="188" x2="778" y2="188" stroke="#A78BFA" stroke-width="2.6"/>
+<text x="786" y="192" fill="#E8EDF6" font-size="11">LatentLens (NN)</text>
+<text x="611.0" y="128" fill="#E9A13B" font-size="11">Loop 2 →</text>
+<text x="48" y="514" fill="#8A94A6" font-size="11">n=48 prompts (16/category) for Patchscope/LatentLens; tuned lens on held-out 40; random-state Patchscope floor 0.00 top-1.</text>
+<text x="48" y="534" fill="#8A94A6" font-size="11" opacity="0.7">exomoon-lab · loopscope · phase4 · v1.0</text>
+</svg>
