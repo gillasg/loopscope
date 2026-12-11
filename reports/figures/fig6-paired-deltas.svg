@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="426" style="background:#ffffff;font-family:sans-serif">
+<text x="490" y="24" font-size="16" text-anchor="middle" fill="#000">Paired deltas in answer recovery (95% bootstrap CI)</text>
+<line x1="444.8" y1="36" x2="444.8" y2="350" stroke="#000" stroke-width="1"/>
+<text x="290" y="60" font-size="12" text-anchor="end" fill="#000">Loop1: Jac - Logit (n=100)</text>
+<line x1="720.7" y1="56" x2="910.9" y2="56" stroke="#d62728" stroke-width="2"/>
+<line x1="720.7" y1="51" x2="720.7" y2="61" stroke="#d62728" stroke-width="2"/>
+<line x1="910.9" y1="51" x2="910.9" y2="61" stroke="#d62728" stroke-width="2"/>
+<circle cx="816.0" cy="56" r="4" fill="#d62728"/>
+<text x="918.9" y="60" font-size="11" fill="#000">+0.345 [+0.256, +0.433]</text>
+<text x="290" y="94" font-size="12" text-anchor="end" fill="#000">Loop1: Patch - Logit (n=60)</text>
+<line x1="440.8" y1="90" x2="525.5" y2="90" stroke="#2ca02c" stroke-width="2"/>
+<line x1="440.8" y1="85" x2="440.8" y2="95" stroke="#2ca02c" stroke-width="2"/>
+<line x1="525.5" y1="85" x2="525.5" y2="95" stroke="#2ca02c" stroke-width="2"/>
+<circle cx="484.0" cy="90" r="4" fill="#2ca02c"/>
+<text x="533.5" y="94" font-size="11" fill="#000">+0.036 [-0.004, +0.075]</text>
+<text x="290" y="128" font-size="12" text-anchor="end" fill="#000">Loop1: Jac - Patch (n=60)</text>
+<line x1="589.1" y1="124" x2="745.6" y2="124" stroke="#d62728" stroke-width="2"/>
+<line x1="589.1" y1="119" x2="589.1" y2="129" stroke="#d62728" stroke-width="2"/>
+<line x1="745.6" y1="119" x2="745.6" y2="129" stroke="#d62728" stroke-width="2"/>
+<circle cx="666.5" cy="124" r="4" fill="#d62728"/>
+<text x="753.6" y="128" font-size="11" fill="#000">+0.206 [+0.134, +0.280]</text>
+<text x="290" y="162" font-size="12" text-anchor="end" fill="#000">Loop2: Jac - Logit (n=100)</text>
+<line x1="577.4" y1="158" x2="695.2" y2="158" stroke="#d62728" stroke-width="2"/>
+<line x1="577.4" y1="153" x2="577.4" y2="163" stroke="#d62728" stroke-width="2"/>
+<line x1="695.2" y1="153" x2="695.2" y2="163" stroke="#d62728" stroke-width="2"/>
+<circle cx="635.6" cy="158" r="4" fill="#d62728"/>
+<text x="703.2" y="162" font-size="11" fill="#000">+0.177 [+0.123, +0.233]</text>
+<text x="290" y="196" font-size="12" text-anchor="end" fill="#000">Loop2: Patch - Logit (n=60)</text>
+<line x1="329.1" y1="192" x2="376.4" y2="192" stroke="#2ca02c" stroke-width="2"/>
+<line x1="329.1" y1="187" x2="329.1" y2="197" stroke="#2ca02c" stroke-width="2"/>
+<line x1="376.4" y1="187" x2="376.4" y2="197" stroke="#2ca02c" stroke-width="2"/>
+<circle cx="352.7" cy="192" r="4" fill="#2ca02c"/>
+<text x="384.4" y="196" font-size="11" fill="#000">-0.086 [-0.108, -0.064]</text>
+<text x="290" y="230" font-size="12" text-anchor="end" fill="#000">Loop2: Jac - Patch (n=60)</text>
+<line x1="578.5" y1="226" x2="735.8" y2="226" stroke="#d62728" stroke-width="2"/>
+<line x1="578.5" y1="221" x2="578.5" y2="231" stroke="#d62728" stroke-width="2"/>
+<line x1="735.8" y1="221" x2="735.8" y2="231" stroke="#d62728" stroke-width="2"/>
+<circle cx="655.1" cy="226" r="4" fill="#d62728"/>
+<text x="743.8" y="230" font-size="11" fill="#000">+0.195 [+0.124, +0.270]</text>
+<text x="290" y="264" font-size="12" text-anchor="end" fill="#000">Logit L2-L1 (n=100)</text>
+<line x1="587.2" y1="260" x2="658.6" y2="260" stroke="#1f77b4" stroke-width="2"/>
+<line x1="587.2" y1="255" x2="587.2" y2="265" stroke="#1f77b4" stroke-width="2"/>
+<line x1="658.6" y1="255" x2="658.6" y2="265" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="623.3" cy="260" r="4" fill="#1f77b4"/>
+<text x="666.6" y="264" font-size="11" fill="#000">+0.166 [+0.132, +0.199]</text>
+<text x="290" y="298" font-size="12" text-anchor="end" fill="#000">Jac L2-L1 (n=100)</text>
+<line x1="422.3" y1="294" x2="462.9" y2="294" stroke="#1f77b4" stroke-width="2"/>
+<line x1="422.3" y1="289" x2="422.3" y2="299" stroke="#1f77b4" stroke-width="2"/>
+<line x1="462.9" y1="289" x2="462.9" y2="299" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="442.9" cy="294" r="4" fill="#1f77b4"/>
+<text x="470.9" y="298" font-size="11" fill="#000">-0.002 [-0.021, +0.017]</text>
+<text x="290" y="332" font-size="12" text-anchor="end" fill="#000">Patch L2-L1 (n=60)</text>
+<line x1="445.7" y1="328" x2="483.1" y2="328" stroke="#1f77b4" stroke-width="2"/>
+<line x1="445.7" y1="323" x2="445.7" y2="333" stroke="#1f77b4" stroke-width="2"/>
+<line x1="483.1" y1="323" x2="483.1" y2="333" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="464.4" cy="328" r="4" fill="#1f77b4"/>
+<text x="491.1" y="332" font-size="11" fill="#000">+0.018 [+0.001, +0.036]</text>
+<text x="444.8" y="374" font-size="11" text-anchor="middle" fill="#000">0</text>
+</svg>
