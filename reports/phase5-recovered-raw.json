@@ -1,0 +1,77 @@
+{
+  "recovered_from": "stage logs of Colab sessions loopscope-p5b/p5d/p5e (the VMs were reclaimed before the checkpoint JSONs could be fetched)",
+  "model": "Nanbeige/Nanbeige4.3-3B",
+  "smoke": {
+    "n_layers": 22,
+    "calls_per_forward": {"loops1": {"layer": 1, "norm": 1, "head": 1},
+                          "loops2": {"layer": 2, "norm": 2, "head": 1},
+                          "loops3": {"layer": 3, "norm": 3, "head": 1},
+                          "loops4": {"layer": 4, "norm": 4, "head": 1}},
+    "head_per_loop": false,
+    "forward_ms": {"loops1": 39.6, "loops2": 73.2, "loops3": 106.3, "loops4": 139.6},
+    "sanity": {
+      "lra_beta1_top1_matches_stock3": true,
+      "lra_beta0_top1_matches_stock2": true,
+      "lra_beta0_maxdiff_vs_stock2": 0.0,
+      "entry_damp_gamma1_matches_stock2": true,
+      "plb_rho1_top1_matches_stock2": true,
+      "plb_rho1_maxdiff_softmax_vs_stock2": 0.00281,
+      "rand_perm_changes_top1": true,
+      "rand_dir_changes_top1": true,
+      "applied_counts": {"lra": 22, "entry_damp": 1, "plb": 1, "disco": 1},
+      "stock_generation_loop2_orig": "131",
+      "stock_generation_loop3_orig": "Jup>+NJNU Jup NU Jup NU NU NU"
+    }
+  },
+  "task_a_selection_set": {
+    "cohort": "prompts.json (Phase 1-3 set, n=100) - the pre-registered selection set",
+    "contains": {
+      "stock1": 0.22,
+      "stock2": 0.78,
+      "lra3_b0": 0.78,
+      "lra3_b025": 0.78,
+      "lra3_b05": 0.78,
+      "lra3_b075": 0.78,
+      "lra3_b10": 0.0,
+      "dr3_g025": 0.05,
+      "dr3_g05": 0.01,
+      "dr3_g075": 0.08,
+      "dr4_g05": 0.56,
+      "dr4_g075": 0.75,
+      "plb3_r05": 0.77,
+      "plb3_r075": 0.78,
+      "plb3_r09": 0.78,
+      "plb3_r10": 0.78,
+      "plb4_r05": 0.77,
+      "plb4_r075": 0.78,
+      "plb4_r10": 0.78
+    },
+    "not_run": ["lra4_b0", "lra4_b025", "lra4_b05", "lra4_b075", "lra4_b10"],
+    "notes": [
+      "Every layer-wise anchoring setting that avoids the collapse (beta <= 0.75) reproduces the stock loop-2 answer exactly, on all 100 prompts, with the same greedy token counts (3.27 decoding steps on average) - the loop-3 layers change nothing once their outputs are anchored to loop 2.",
+      "beta = 1.0 is stock loop 3: contains 0.00 and 10 decode steps on every prompt (the collapse).",
+      "Entry damping (damped recurrence) degrades: loop 3 gamma 0.25/0.5/0.75 = 0.05/0.01/0.08; loop 4 gamma 0.5/0.75 = 0.56/0.75.",
+      "Per-loop logit blending with rho >= 0.75 reproduces the loop-2 answer family (0.77-0.78)."
+    ]
+  },
+  "task_a_heldout": {
+    "cohort": "prompts_heldout.json (n=100)",
+    "contains": {"stock1": 0.20, "stock2": 0.77},
+    "note": "Baselines measured in session loopscope-p5d immediately before the VM was reclaimed; no variant or null condition completed on the held-out set."
+  },
+  "task_b": {"status": "not run", "note": "The halting sweep and the wall-clock benchmark need the held-out decode runs that never completed."},
+  "cu": {
+    "before": 354.15,
+    "after": 345.90,
+    "delta": 8.25,
+    "hard_cap": 8.0,
+    "over_cap": 0.25,
+    "sessions": [
+      {"name": "loopscope-p5", "outcome": "wedged kernel; argparse rejected the kernel argv and the CLI never returned; no science output", "cu": 2.73},
+      {"name": "loopscope-p5b", "outcome": "smoke + lra3 selection grid + start of dr/plb; kernel connection lost", "cu": 1.6},
+      {"name": "loopscope-p5c", "outcome": "dependency faults (sentencepiece/protobuf, stale bundle); wedged kernel", "cu": 0.7},
+      {"name": "loopscope-p5d", "outcome": "complete selection grid for dr/plb + held-out stock baselines; VM reclaimed mid-eval", "cu": 1.3},
+      {"name": "loopscope-p5e", "outcome": "wrong transformers version in the child (5.24.1 -> NaN) so the eval produced zeros; stopped at the cap", "cu": 1.9}
+    ]
+  }
+}

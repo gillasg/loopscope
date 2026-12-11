@@ -27,13 +27,25 @@ Research brief: `/home/dev/code/docs/loopscope-research.md` (read it first).
   cure, LoopMax speculation check); `scripts/assemble_phase4.py` computes
   bootstrap CIs and writes the figures; `scripts/gen_prompts_heldout.py`
   builds the hash-disjoint 100-prompt held-out set.
+- `scripts/run_phase5_colab.py` — Phase-5 runner (loop-count wall:
+  layer-wise residual anchoring / damped recurrence / per-loop blend on
+  loops 3–4 with norm-matched nulls; adaptive per-token halting against
+  stock loop 1 and loop 2 with measured wall clock);
+  `scripts/assemble_phase5.py` writes `phase5-metrics.json`,
+  `phase5-frontier-frames.json` and the figures;
+  `scripts/dev_check_phase5.py` is the CPU-only fake-model harness that
+  checks the hook maths (β=1 = stock, β=0 = source replica, ρ=1 = source
+  distribution) without a GPU. Protocol frozen in
+  `reports/phase5-preregistration.json` before the run.
 - `tests/` — synthetic unit tests (fake modules / tiny vectors, no weights).
 - `reports/` — `phase1-nanbeige.md` (paper-grade report),
   `metrics.json` (full numbers), `loopscope-frames.json` (compact
   viewer-ready subsample: 24 prompts x 44 visits x top-5);
   `phase2-3-ambitious.md` + `phase23-metrics.json` +
   `loopscope-frames-p23.json` (24 x 44 top-5 + top-12 neuron acts);
-  `phase4-closure.md` + `phase4-metrics.json` + `figures/`.
+  `phase4-closure.md` + `phase4-metrics.json` + `figures/`;
+  `phase5-frontier.md` + `phase5-metrics.json` +
+  `phase5-frontier-frames.json` + `figures/`.
 
 ## Rules
 

@@ -1,0 +1,66 @@
+{
+  "phase": 5,
+  "title": "Break the loop-count wall + adaptive per-token halting",
+  "written_before_gpu_run": "2026-12-11",
+  "model": "Nanbeige/Nanbeige4.3-3B",
+  "selection_set": {
+    "name": "phase1-3 prompts",
+    "path": "prompts/prompts.json",
+    "n": 100,
+    "role": "all hyperparameter and policy selection happens here only"
+  },
+  "evaluation_set": {
+    "name": "held-out (phase 4)",
+    "path": "prompts/prompts_heldout.json",
+    "n": 100,
+    "role": "evaluated ONCE per pre-registered pick; no tuning, no early stopping",
+    "disjointness": "inherited from Phase 4: sha256 of full prompt, question line and (question, expected) pair all disjoint from the selection set (scripts/gen_prompts_heldout.py asserts it)"
+  },
+  "task_a": {
+    "question": "can loop 3 / loop 4 beat stock loop 2 (>77% contains) with a generalised DiscoLoop?",
+    "reference": "stock loop 2, recomputed in-session on both sets",
+    "families": {
+      "lra": {
+        "description": "layer-wise residual anchoring: on the target loop's call of every physical layer, out <- anchor + beta*(out - anchor) with anchor = the same layer's output in the source loop",
+        "source_loop_call0": 1,
+        "grid_lra3": {"targets": [2], "beta": [0.0, 0.25, 0.5, 0.75, 1.0]},
+        "grid_lra4": {"targets": [2, 3], "beta": [0.0, 0.25, 0.5, 0.75, 1.0]},
+        "note": "beta=1.0 reproduces the stock loop (built-in sanity check); beta=0.0 makes the target loop an exact replica of the source loop"
+      },
+      "dr": {
+        "description": "damped recurrence: blend the layer-0 input residual of the target loop toward its source-loop input, in <- (1-gamma)*in + gamma*in_ref",
+        "grid_dr3": {"targets": [2], "gamma": [0.25, 0.5, 0.75]},
+        "grid_dr4": {"targets": [2, 3], "gamma": [0.5, 0.75]},
+        "note": "gamma=1.0 would make every target-loop entry equal to the source entry (not in grid); gamma=0.0 is stock"
+      },
+      "plb": {
+        "description": "per-loop blend: mix the target loop's next-token distribution with the source loop's at the same prefix, p <- (1-rho)*p_t + rho*p_src; betas at readout only",
+        "grid_plb3": {"targets": [2], "rho": [0.5, 0.75, 0.9, 1.0]},
+        "grid_plb4": {"targets": [3], "rho": [0.5, 0.75, 1.0]},
+        "note": "rho=1.0 reproduces the source (loop-2) greedy decode exactly and is the anchor upper-bound control"
+      }
+    },
+    "selection_rule": "for each (family, target loop) cell pick the config with the highest contains rate on the selection set; ties broken by the smaller deviation from beta/gamma/rho=1 (i.e. the less invasive setting). Selections are frozen into the metrics artifact before the evaluation stage starts.",
+    "claims": {
+      "primary": "for each picked variant, paired (per-prompt) bootstrap difference in contains vs stock loop 2 on the held-out 100, 10,000 replicates, seed 777, 95% percentile CI; a win is claimed only if the CI lower bound > 0",
+      "nulls": "norm-matched random-direction anchor (per-token norm matched, fixed-seed Gaussian) and randomised-anchor (dimension permutation of the real anchor, exactly norm preserving) for every picked variant; a variant is 'content-bearing' only if its paired CI vs both nulls excludes 0",
+      "honesty": "if no picked variant beats stock loop 2, report the reached ceiling with CIs and do not re-tune on the held-out set"
+    },
+    "bootstrap": {"replicates": 10000, "seed": 777, "ci": "percentile 95%"}
+  },
+  "task_b": {
+    "question": "does adaptive per-token halting beat loop-1 speed AND loop-2 accuracy at the same time?",
+    "decoder": "greedy, max 10 new tokens, stop on EOS/newline, use_cache=False full re-forward (same harness as phases 1-4)",
+    "policy": "per decode step: run loop 1; if the loop-1 next-token entropy H <= tau_H emit its argmax and move on; otherwise re-run the prefix at HARD_LOOPS with the pre-registered hard-path config and emit that argmax",
+    "hard_path": {
+      "H2": "loops=2, no intervention",
+      "H3": "loops=3 with the Task-A loop-3 family winner selected on the selection set (lra/dr/plb, whichever has the highest selection contains)"
+    },
+    "tau_grid": "quantiles q in {0.10, 0.25, 0.40, 0.55, 0.70, 0.85} of the loop-1 next-token entropy distribution measured on the selection set (so tau_H is a measured number, not a guess); the implies tau_H per quantile is reported",
+    "selection_rule": "tau* = the threshold with the largest halt fraction (smallest mean wall clock) among thresholds whose selection-set contains is >= stock loop-2 selection contains - 0.02; if no threshold qualifies, report that no threshold qualifies and report the frontier with no claim",
+    "endpoint": "held-out 100, evaluated once: contains accuracy, paired bootstrap CI vs stock loop 1 and stock loop 2, mean wall clock per prompt (cuda synchronised), exit-rate distribution per token and per step index",
+    "speed_rule": "a speed claim requires measured total wall clock below stock loop 2 on the same prompts in the same session; theoretical FLOPs are not reported as speed"
+  },
+  "budget": {"hard_cu_cap": 8.0, "teardown": "Active assignments verified 0 twice before launch and twice after teardown"},
+  "random_controls_seeds": {"rand_dir_anchor": 20261221, "rand_perm_anchor": 20261222, "bootstrap": 777}
+}
